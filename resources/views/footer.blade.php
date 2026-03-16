@@ -18,5 +18,6 @@
     <div>
         <h2 id="judul">Copyright 2026</h2>
         <h2 id="judul">All Rights Reserved</h2>
+        <h2>Jangan Homo</h2>
     </div>
 </div>
