@@ -16,7 +16,7 @@
 
 <div class="footerContainer">
     <div>
-        <h2 id="judul">Copyright 2024</h2>
+        <h2 id="judul">Copyright 2026</h2>
         <h2 id="judul">All Rights Reserved</h2>
     </div>
 </div>
